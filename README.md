@@ -1,16 +1,72 @@
-# React + Vite
+Queue Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and interactive Queue Management System built using React and Tailwind CSS. This project helps manage customers in a queue by adding customers, tracking their status, and removing them when their service is completed.
 
-Currently, two official plugins are available:
+🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Add new customers to the queue
+- Assign unique IDs to customers
+- Track customer service status
+- Update queue status dynamically
+- Remove customers from the queue
+- Responsive and clean user interface
+- Real-time UI updates using React state
 
-## React Compiler
+🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React 19
+- JavaScript
+- Tailwind CSS 4
+- Vite
+- Lucide React
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Clone the repository:
+
+git clone https://github.com/Prajwalpm1/Queue-Management-.git
+
+Navigate to the project directory:
+
+cd Queue-Management-
+
+Install dependencies:
+
+npm install
+
+Start the development server:
+
+npm run dev
+
+Open the local URL provided by Vite in your browser.
+
+🏗️ Build
+
+To create a production build:
+
+npm run build
+
+📚 What I Learned
+
+- Managing state using React's "useState"
+- Updating arrays and objects immutably
+- Handling events and passing props between components
+- Building reusable React components
+- Styling interfaces using Tailwind CSS
+
+🔮 Future Improvements
+
+- Search customers by name or ID
+- Add waiting time tracking
+- Display queue statistics
+- Save queue data using local storage
+- Add priority queue support
+
+👨‍💻 Author
+
+Prajwal Maale
+
+GitHub: "@Prajwalpm1" (https://github.com/Prajwalpm1)
+
+---
+
+⭐ If you like this project, consider giving it a star!
